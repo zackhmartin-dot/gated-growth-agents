@@ -1,0 +1,8 @@
+{
+  "name": "gated-growth-agents",
+  "description": "Marketing agents with rules enforced by code",
+  "owner": { "name": "Zack Martin" },
+  "plugins": [
+    { "name": "gated-growth-agents", "source": "./", "description": "13 skills, 45 jobs, 5 agents, 9 gates and an outbound guard" }
+  ]
+}

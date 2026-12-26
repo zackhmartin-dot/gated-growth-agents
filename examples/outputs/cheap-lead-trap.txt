@@ -1,0 +1,17 @@
+GATE: PASS
+
+| Channel | Spend | Leads | qualified | Cost per lead | Cost per qualified | 80% range | Enough data |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Social forms with screening questions | $24,000 | 320 | 96 | $75 | $250 | $225 to $280 | yes |
+| Paid search | $30,000 | 300 | 105 | $100 | $286 | $259 to $317 | yes |
+| Social instant forms | $24,000 | 800 | 64 | $30 | $375 | $322 to $438 | yes |
+| Community ads | $6,000 | 240 | 14 | $25 | $429 | $309 to $598 | yes |
+
+Cheap lead traps
+- CONFIRMED: Social instant forms has cheaper leads than Social forms with screening questions, but costs more per qualified.
+- CONFIRMED: Social instant forms has cheaper leads than Paid search, but costs more per qualified.
+- POSSIBLE: Community ads has cheaper leads than Social instant forms, but costs more per qualified.
+- CONFIRMED: Community ads has cheaper leads than Social forms with screening questions, but costs more per qualified.
+- POSSIBLE: Community ads has cheaper leads than Paid search, but costs more per qualified.
+
+exit code: 0

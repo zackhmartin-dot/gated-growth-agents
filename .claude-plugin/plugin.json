@@ -1,0 +1,9 @@
+{
+  "name": "gated-growth-agents",
+  "version": "0.2.0",
+  "description": "A marketing department: 13 skills, 45 job playbooks and 5 agents, with tested gates, separated roles, and a guard that stops anything from sending, publishing or spending.",
+  "author": { "name": "Zack Martin", "url": "https://github.com/zackhmartin-dot" },
+  "repository": "https://github.com/zackhmartin-dot/gated-growth-agents",
+  "license": "MIT",
+  "keywords": ["marketing", "growth", "demand-generation", "agents", "evaluation"]
+}

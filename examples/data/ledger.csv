@@ -1,0 +1,5 @@
+id,owner,hypothesis,metric,success_rule,start,kill_date,original_kill_date,status,decision,decided_on
+T-01,Jordan,Screening questions raise lead quality,Cost per qualified lead,Falls 20% or more,2026-09-01,2026-10-15,2026-10-15,decided,keep,2026-10-14
+T-02,Jordan,A video above the form lifts sign-ups,Form conversion rate,Rises 10% or more,2026-10-01,2026-11-10,2026-11-10,running,,
+T-03,Sam,Community ads reach buyers search misses,Cost per opportunity,Under $1500,2026-09-15,2026-12-31,2026-10-31,running,,
+T-04,,A podcast builds awareness,Awareness,We feel good about it,2026-11-01,,,running,,

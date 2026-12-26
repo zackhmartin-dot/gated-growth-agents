@@ -1,0 +1,14 @@
+{
+  "revenue_goal": 1200000,
+  "average_deal": 30000,
+  "budget": 260000,
+  "sales_cycle_days": 75,
+  "reps": 5,
+  "opportunities_per_rep": 30,
+  "start": "2027-01-01",
+  "end": "2027-06-30",
+  "win_rate": {"low": 0.18, "base": 0.24, "high": 0.28, "source": "CRM, last four quarters"},
+  "qualified_to_opportunity": {"low": 0.30, "base": 0.36, "high": 0.42, "source": "CRM, last four quarters"},
+  "lead_to_qualified": {"low": 0.20, "base": 0.28, "high": 0.34, "source": "assumption"},
+  "cost_per_lead": {"low": 75, "base": 95, "high": 120, "source": "ad platforms, last 90 days"}
+}

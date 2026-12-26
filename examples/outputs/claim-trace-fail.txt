@@ -1,0 +1,7 @@
+NOT TRACED: 5 figures, 3 evidence rows used, 4 failures
+- '3x' does not match E2: Cost per lead rose 3x.
+- E3 is internal and cannot go to an outside reader
+- '40%' has no evidence tag: Conversion is up 40% and this is proven to work everywhere.
+- 'proven to' is a claim with no evidence: Conversion is up 40% and this is proven to work everywhere.
+
+exit code: 1

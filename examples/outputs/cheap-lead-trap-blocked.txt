@@ -1,0 +1,5 @@
+GATE: BLOCKED
+- Paid search qualified is blank. Unknown is not zero.
+- Social has more qualified than leads. Check the join.
+
+exit code: 2

@@ -1,0 +1,4 @@
+id,value,claim,source,checked_on,permission
+E1,$375 to $250,Cost per qualified lead after adding screening questions,examples/data/funnel.csv test read,2026-11-20,public
+E2,2.5x,Increase in cost per lead over the same period,examples/data/funnel.csv test read,2026-11-20,public
+E3,$1.2M,First-half revenue goal,examples/data/plan.json,2026-11-20,internal

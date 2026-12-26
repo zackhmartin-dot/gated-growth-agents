@@ -1,0 +1,6 @@
+DECISIONS NEEDED: 4 tests, 3 with problems, as of 2026-11-30
+- T-02: 20 days past its kill date with no decision
+- T-03: kill date moved 61 days later
+- T-04: no owner; success rule has no number in it; no valid kill date; no original kill date, so a moved deadline cannot be seen
+
+exit code: 1

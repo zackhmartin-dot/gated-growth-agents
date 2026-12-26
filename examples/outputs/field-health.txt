@@ -1,0 +1,10 @@
+GATE: PASS. 50 records.
+
+| Field | Filled | Real values | Verdict | Notes |
+|---|---:|---:|---|---|
+| industry | 100% | 40% | DO NOT USE | 60% is filler such as 'other' or 'n/a' |
+| title | 94% | 94% | TRUSTED | 19 of 20 right by hand |
+| country | 100% | 100% | UNPROVEN | 90% share one value ('united states'). Possibly a default; 9 of 10 right by hand; check more records |
+| source | 50% | 50% | DO NOT USE | 100% share one value ('web'). Possibly a default |
+
+exit code: 0

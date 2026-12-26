@@ -1,0 +1,12 @@
+GATE: PASS. Sorted by recent spend.
+
+| Ad | Verdict | Click rate change | Cost per result, first to recent | Recent spend |
+|---|---|---:|---:|---:|
+| Founder clip | WORN | -38% | $100 to $140 | $6,000 |
+| Price comparison | WATCH | -12% | $120 to $139 | $5,000 |
+| Customer quote | FRESH | -3% | $125 to $129 | $3,750 |
+| New sketch | TOO EARLY | too few clicks | $200 to $130 | $260 |
+
+Wear can also mean the audience is used up. Check headroom before replacing the ad.
+
+exit code: 0

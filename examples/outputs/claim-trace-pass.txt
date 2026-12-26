@@ -1,0 +1,4 @@
+TRACED: 3 figures, 2 evidence rows used, 0 failures
+This proves each figure matches the ledger. It does not prove the ledger is right.
+
+exit code: 0

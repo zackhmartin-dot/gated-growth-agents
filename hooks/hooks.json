@@ -1,0 +1,18 @@
+{
+  "description": "Blocks connector calls that send, publish or spend. Asks before shell commands that push or post.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|mcp__.*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": ["-I", "${CLAUDE_PLUGIN_ROOT}/hooks/outbound_guard.py"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

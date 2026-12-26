@@ -1,0 +1,13 @@
+{
+  "fit": [
+    {"field": "size", "in": ["50-199", "200-999"], "points": 25},
+    {"field": "role", "in": ["marketing lead", "operations lead"], "points": 20}
+  ],
+  "timing": [
+    {"event": "asked for a demo", "points": 40, "half_life_days": 14},
+    {"event": "new office", "points": 20, "half_life_days": 60}
+  ],
+  "disqualify": [
+    {"field": "type", "in": ["student", "competitor"], "reason": "not a buyer"}
+  ]
+}

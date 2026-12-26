@@ -1,0 +1,51 @@
+record,industry,title,country,source
+R01,Other,,Canada,web
+R02,Other,Title 1,United States,
+R03,Other,Title 2,United States,web
+R04,Health,Title 3,United States,
+R05,Retail,Title 4,United States,web
+R06,Other,Title 5,United States,
+R07,Other,Title 6,United States,web
+R08,Other,Title 7,United States,
+R09,Retail,Title 8,United States,web
+R10,Health,Title 0,United States,
+R11,Other,Title 1,Canada,web
+R12,Other,Title 2,United States,
+R13,Other,Title 3,United States,web
+R14,Health,Title 4,United States,
+R15,Retail,Title 5,United States,web
+R16,Other,Title 6,United States,
+R17,Other,Title 7,United States,web
+R18,Other,,United States,
+R19,Retail,Title 0,United States,web
+R20,Health,Title 1,United States,
+R21,Other,Title 2,Canada,web
+R22,Other,Title 3,United States,
+R23,Other,Title 4,United States,web
+R24,Health,Title 5,United States,
+R25,Retail,Title 6,United States,web
+R26,Other,Title 7,United States,
+R27,Other,Title 8,United States,web
+R28,Other,Title 0,United States,
+R29,Retail,Title 1,United States,web
+R30,Health,Title 2,United States,
+R31,Other,Title 3,Canada,web
+R32,Other,Title 4,United States,
+R33,Other,Title 5,United States,web
+R34,Health,Title 6,United States,
+R35,Retail,,United States,web
+R36,Other,Title 8,United States,
+R37,Other,Title 0,United States,web
+R38,Other,Title 1,United States,
+R39,Retail,Title 2,United States,web
+R40,Health,Title 3,United States,
+R41,Other,Title 4,Canada,web
+R42,Other,Title 5,United States,
+R43,Other,Title 6,United States,web
+R44,Health,Title 7,United States,
+R45,Retail,Title 8,United States,web
+R46,Other,Title 0,United States,
+R47,Other,Title 1,United States,web
+R48,Other,Title 2,United States,
+R49,Retail,Title 3,United States,web
+R50,Health,Title 4,United States,

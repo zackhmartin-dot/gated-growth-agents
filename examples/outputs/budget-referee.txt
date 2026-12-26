@@ -1,0 +1,13 @@
+GATE: BLOCKED
+Target $400. Conversion lag 21 days. As of 2026-11-30.
+
+| Channel | Verdict | Largest step | Average cost | Cost of last dollars | Periods too fresh | Why |
+|---|---|---:|---:|---:|---:|---|
+| Paid search | SCALE | +20% | $295 | $333 | 1 | average and last dollars both beat target |
+| Social | HOLD | none | $375 | $833 | 1 | average looks fine, but the last dollars cost too much |
+| Display | REDUCE | none | $691 | unknown | 1 | even the best case ($543) is over target |
+| Partner newsletters | BLOCKED | none | unknown | unknown | 1 | only 1 mature period(s), need 2 |
+
+Nothing was changed. A person approves every budget move.
+
+exit code: 2

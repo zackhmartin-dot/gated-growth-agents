@@ -1,0 +1,14 @@
+PLAN DOES NOT CLOSE (base case)
+- sales can work 150 opportunities, the plan needs 167
+
+| Case | Deals | Opportunities | Qualified | Leads | Spend |
+|---|---:|---:|---:|---:|---:|
+| worst | 40 | 223 | 744 | 3,720 | $446,400 |
+| base | 40 | 167 | 464 | 1,658 | $157,510 |
+| best | 40 | 143 | 341 | 1,003 | $75,225 |
+
+Budget $260,000. Sales capacity 150 opportunities.
+Last day a new opportunity can still close in time: 2027-04-16.
+Rests on assumptions: lead_to_qualified. Treat this as a scenario, not a forecast.
+
+exit code: 1
